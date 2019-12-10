@@ -14,7 +14,7 @@ Clone this project and move `pytorch_griffinlim` folder to the current folder.
 
 Result
 ---
-Compare to numpy version, the result is still slightly worse. Feel free to open issue to make the program more better :-)
+Compare to numpy version, the result is still slightly worse but MUCH MUCH faster. Feel free to open issue to make the program more better :-)
 
 Example
 ---
