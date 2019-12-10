@@ -5,7 +5,7 @@
 
 Introduction
 ---
-In this repository, we try to re-implement the Gifflin-Lim algorithm with PyTorch. Since the official PyTorch doesn't support complex number, we use this to deal with STFT and ISTFT. Check out the example below to see how to use it.
+In this repository, we try to re-implement the Griffin-Lim algorithm with PyTorch. Since the official PyTorch doesn't support complex number, we use [this](https://github.com/pseeth/torch-stft) to deal with STFT and ISTFT. Check out the example below to see how to use it.
 
 Result
 ---
@@ -14,5 +14,7 @@ Compare to numpy version, the result is still slightly worse. Feel free to open 
 Example
 ---
 ```python
-
+stft = STFT(filter_length=1024, hop_length=256, win_length=1024)
+magnitude, phase = stft.transform(audio)
+wave = griffinlim(magnitude, 205000, n_iter=32, hop_length=256, win_length=1024)
 ```
