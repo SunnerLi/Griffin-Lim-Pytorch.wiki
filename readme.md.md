@@ -14,6 +14,8 @@ Compare to numpy version, the result is still slightly worse. Feel free to open 
 Example
 ---
 ```python
+from pytorch_griffinlim.griffinlim import griffinlim
+
 stft = STFT(filter_length=1024, hop_length=256, win_length=1024)
 magnitude, phase = stft.transform(audio)
 wave = griffinlim(magnitude, 205000, n_iter=32, hop_length=256, win_length=1024)
