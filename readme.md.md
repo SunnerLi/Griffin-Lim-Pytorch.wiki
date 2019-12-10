@@ -7,6 +7,11 @@ Introduction
 ---
 In this repository, we try to re-implement the Griffin-Lim algorithm with PyTorch. Since the official PyTorch doesn't support complex number, we use [this](https://github.com/pseeth/torch-stft) to deal with STFT and ISTFT. Check out the example below to see how to use it.
 
+Install
+---
+Clone this project and move `pytorch_griffinlim` folder to the current folder. 
+* Notice: You should install  [torch-stft](https://github.com/pseeth/torch-stft) if you want to run the example code.
+
 Result
 ---
 Compare to numpy version, the result is still slightly worse. Feel free to open issue to make the program more better :-)
