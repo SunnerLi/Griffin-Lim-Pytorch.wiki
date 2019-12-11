@@ -20,6 +20,7 @@ Example
 ---
 ```python
 from pytorch_griffinlim.griffinlim import griffinlim
+from torch_stft import STFT
 
 stft = STFT(filter_length=1024, hop_length=256, win_length=1024)
 magnitude, phase = stft.transform(audio)
